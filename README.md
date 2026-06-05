@@ -23,4 +23,4 @@ Además del desarrollo técnico, se trabajó una identidad visual inspirada en l
 
 **Librería:** SweetAlert2  
 **Almacenamiento:** LocalStorage  
-**Fuentes:** Google Fonts — Bangers + Nunito
+**Fuentes:** Google Fonts — Black Ops One + Nunito
