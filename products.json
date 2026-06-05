@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "Spider-Man",
+    "universe": "Marvel",
+    "category": "Superhéroes",
+    "price": 4500,
+    "stock": 8,
+    "image": "images/Spiderman.png"
+  },
+  {
+    "id": 2,
+    "name": "Iron Man",
+    "universe": "Marvel",
+    "category": "Superhéroes",
+    "price": 5200,
+    "stock": 5,
+    "image": "images/Iron Man.png"
+  },
+  {
+    "id": 3,
+    "name": "Batman",
+    "universe": "DC",
+    "category": "Superhéroes",
+    "price": 4800,
+    "stock": 6,
+    "image": "images/Batman.png"
+  },
+  {
+    "id": 4,
+    "name": "Darth Vader",
+    "universe": "Star Wars",
+    "category": "Ciencia Ficción",
+    "price": 5500,
+    "stock": 4,
+    "image": "images/Darth Vader.png"
+  },
+  {
+    "id": 5,
+    "name": "Yoda",
+    "universe": "Star Wars",
+    "category": "Ciencia Ficción",
+    "price": 5000,
+    "stock": 7,
+    "image": "images/Yoda.png"
+  },
+  {
+    "id": 6,
+    "name": "Frodo Bolsón",
+    "universe": "El Señor de los Anillos",
+    "category": "Fantasía",
+    "price": 4700,
+    "stock": 3,
+    "image": "images/Frodo.png"
+  },
+  {
+    "id": 7,
+    "name": "Gandalf",
+    "universe": "El Señor de los Anillos",
+    "category": "Fantasía",
+    "price": 5100,
+    "stock": 5,
+    "image": "images/Gandalf.png"
+  },
+  {
+    "id": 8,
+    "name": "Goku",
+    "universe": "Dragon Ball",
+    "category": "Anime",
+    "price": 4900,
+    "stock": 9,
+    "image": "images/Goku.png"
+  },
+  {
+    "id": 9,
+    "name": "Naruto",
+    "universe": "Naruto",
+    "category": "Anime",
+    "price": 4600,
+    "stock": 11,
+    "image": "images/Naruto.png"
+  },
+  {
+    "id": 10,
+    "name": "Walter White",
+    "universe": "Breaking Bad",
+    "category": "Series",
+    "price": 5300,
+    "stock": 4,
+    "image": "images/Walter White.png"
+  },
+  {
+    "id": 11,
+    "name": "The Mandalorian",
+    "universe": "Star Wars",
+    "category": "Ciencia Ficción",
+    "price": 5800,
+    "stock": 6,
+    "image": "images/Mandalorian.png"
+  },
+  {
+    "id": 12,
+    "name": "Wonder Woman",
+    "universe": "DC",
+    "category": "Superhéroes",
+    "price": 4900,
+    "stock": 7,
+    "image": "images/Wonder Woman.png"
+  },
+  {
+    "id": 13,
+    "name": "Jon Snow",
+    "universe": "Game of Thrones",
+    "category": "Series",
+    "price": 5100,
+    "stock": 3,
+    "image": "images/Jon Snow.png"
+  },
+  {
+    "id": 14,
+    "name": "Kamado Tanjiro",
+    "universe": "Demon Slayer",
+    "category": "Anime",
+    "price": 5500,
+    "stock": 5,
+    "image": "images/Kamado Tanjiro.png"
+  },
+  {
+    "id": 15,
+    "name": "Anakin Skywalker",
+    "universe": "Star Wars",
+    "category": "Ciencia Ficción",
+    "price": 4800,
+    "stock": 4,
+    "image": "images/Anakin Skywalker.png"
+  },
+  {
+    "id": 16,
+    "name": "Obi Wan Kenobi",
+    "universe": "Star Wars",
+    "category": "Ciencia Ficción",
+    "price": 5700,
+    "stock": 2,
+    "image": "images/Obi Wan Kenobi.png"
+  },
+  {
+    "id": 17,
+    "name": "Ezio Auditore",
+    "universe": "Assassin's Creed",
+    "category": "Juegos",
+    "price": 6100,
+    "stock": 1,
+    "image": "images/Ezio Auditore.png"
+  },
+  {
+    "id": 18,
+    "name": "Jim Raynor",
+    "universe": "Starcraft",
+    "category": "Juegos",
+    "price": 9500,
+    "stock": 0,
+    "image": "images/Jim Raynor.png"
+  },
+  {
+    "id": 19,
+    "name": "Chell",
+    "universe": "Portal 2",
+    "category": "Juegos",
+    "price": 4800,
+    "stock": 7,
+    "image": "images/Chell.png"
+  },
+  {
+    "id": 20,
+    "name": "Arthas Lich King",
+    "universe": "Warcraft",
+    "category": "Juegos",
+    "price": 9500,
+    "stock": 1,
+    "image": "images/Arthas Lich King.png"
+  },
+  {
+    "id": 21,
+    "name": "Vegeta",
+    "universe": "Dragon Ball",
+    "category": "Anime",
+    "price": 4900,
+    "stock": 6,
+    "image": "images/Vegeta.png"
+  },
+  {
+    "id": 22,
+    "name": "Qui Gon Jinn",
+    "universe": "Star Wars",
+    "category": "Ciencia Ficción",
+    "price": 8200,
+    "stock": 2,
+    "image": "images/Qui Gon Jinn.png"
+  },
+  {
+    "id": 23,
+    "name": "Flash",
+    "universe": "DC",
+    "category": "Superhéroes",
+    "price": 4700,
+    "stock": 5,
+    "image": "images/Flash.png"
+  },
+  {
+    "id": 24,
+    "name": "Sheldon Cooper",
+    "universe": "Big Bang Theory",
+    "category": "Series",
+    "price": 5000,
+    "stock": 4,
+    "image": "images/Sheldon Cooper.png"
+  },
+  {
+    "id": 25,
+    "name": "Thor",
+    "universe": "Marvel",
+    "category": "Superhéroes",
+    "price": 5000,
+    "stock": 5,
+    "image": "images/Thor.png"
+  },
+  {
+    "id": 26,
+    "name": "Harry Potter",
+    "universe": "Harry Potter",
+    "category": "Fantasía",
+    "price": 5300,
+    "stock": 8,
+    "image": "images/Harry Potter.png"
+  },
+    {
+    "id": 27,
+    "name": "Whiterun Guard",
+    "universe": "Skyrim",
+    "category": "Juegos",
+    "price": 6100,
+    "stock": 1,
+    "image": "images/Whiterun Guard.png"
+  },
+    {
+    "id": 28,
+    "name": "Punisher",
+    "universe": "Marvel",
+    "category": "Superhéroes",
+    "price": 5900,
+    "stock": 6,
+    "image": "images/Punisher.png"
+  },
+    {
+    "id": 29,
+    "name": "Lex Luthor",
+    "universe": "DC",
+    "category": "Superhéroes",
+    "price": 4000,
+    "stock": 2,
+    "image": "images/Lex Luthor.png"
+  },
+    {
+    "id": 30,
+    "name": "Edward Kenway",
+    "universe": "Assassin's Creed",
+    "category": "Juegos",
+    "price": 7000,
+    "stock": 3,
+    "image": "images/Edward Kenway.png"
+  }
+]

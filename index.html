@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funkópolis 🎮</title>
+  <link rel="icon" href="images/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Funkó<span>polis</span></div>
+    <button class="cart-btn" onclick="location.href='cart.html'">
+      🛒  <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Tu colección <span>favorita</span>,<br>un solo lugar.</h1>
+    <p>Los mejores Funko Pop de todos los universos.</p>
+  </section>
+
+  <!-- BARRA DE BÚSQUEDA -->
+  <div class="search-wrap">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="🔍  Buscar Funko por nombre o universo..."
+    />
+  </div>
+
+  <!-- FILTROS POR CATEGORÍA -->
+  <div class="filters" id="filters-container">
+  </div>
+
+  <!-- GRILLA DE PRODUCTOS -->
+  <section class="products-section">
+    <p class="section-title">Mostrando <span id="products-count">0</span> funkos</p>
+    <div id="products-grid"></div>
+  </section>
+
+  <footer>
+    <img src="images/icon.png" alt="Funkópolis" class="footer-logo" />
+    <p>© 2025 Funkópolis · Proyecto final JavaScript</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
